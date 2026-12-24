@@ -9,7 +9,7 @@ See `docs/specifications/upgrade-spec.md`.
 
 ## Pragmatic AI Labs Specializations
 
-📚 **[Rust Data Engineering Specialization](https://www.coursera.org/specializations/rust-data-engineering)** — 📦 [GitHub: paiml/rust-de-specialization](https://github.com/paiml/rust-de-specialization)
+📚 **[Rust Data Engineering Specialization](https://www.coursera.org/specializations/rust)** — 📦 [GitHub: paiml/rust-de-specialization](https://github.com/paiml/rust-de-specialization)
 
 * 📚 [Rust From Zero](https://www.coursera.org/learn/rust)
 * 📚 [Terminal From Zero](https://www.coursera.org/learn/terminal)
